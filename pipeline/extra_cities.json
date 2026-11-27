@@ -1,0 +1,4 @@
+[
+  { "id": "extra-kosshy", "name": "Kosshy", "name_kk": "Қосшы", "name_ru": "Косшы", "lat": 50.972, "lon": 71.359, "note": "City status since 2021; position from the OpenStreetMap geocoder." },
+  { "id": "extra-alatau", "name": "Alatau", "name_kk": "Алатау", "name_ru": "Алатау", "lat": 43.674, "lon": 77.108, "note": "New city formed around Zhetigen; position from the OpenStreetMap geocoder." }
+]

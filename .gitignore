@@ -1,0 +1,5 @@
+# Downloaded source data (about 300 MB). Recreate it with:
+#   node pipeline/fetch.mjs
+#   node pipeline/fetch_stats.mjs
+#   node pipeline/check_sites.mjs
+raw/
